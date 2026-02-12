@@ -1,0 +1,8 @@
+{
+  "name": "TeamGrid AI Workforce Intelligence",
+  "description": "A modern SaaS landing page for an AI-powered workforce intelligence platform, featuring real-time AI chat demos and productivity analytics visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
